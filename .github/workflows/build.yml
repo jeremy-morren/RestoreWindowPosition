@@ -309,7 +309,7 @@ jobs:
 
       - name: Comment coverage on the pull request
         if: hashFiles('artifacts/coverage-summary/SummaryGithub.md') != ''
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: coverage
           path: artifacts/coverage-summary/SummaryGithub.md
